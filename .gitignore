@@ -1,0 +1,10 @@
+.env
+*_cookies.txt
+
+__pycache__/
+*.py[cod]
+
+downloads/*
+!downloads/.gitkeep
+
+.vscode/
